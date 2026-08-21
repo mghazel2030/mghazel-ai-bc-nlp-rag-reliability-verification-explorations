@@ -1,4 +1,4 @@
-#  NLP — RAG Pipeline: Generation, Anchor Prompting, Defensive Grounding, and Citations
+#  NLP: RAG Pipeline: Generation, Anchor Prompting, Defensive Grounding, and Citations
 
 **Mohsen Ghazel | August 2026**
 
